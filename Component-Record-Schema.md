@@ -1,5 +1,3 @@
-# Component Record Schema
-
 ## Common Record Fields
 Every component record in the database will <u>always</u> contain the fields described below.  **Unless otherwise indicated, all fields are automatically added by the database when the component is created and/or edited.**
 
