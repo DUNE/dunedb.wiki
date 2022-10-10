@@ -1,7 +1,3 @@
-h3 {
-  margin: 0;
-}
-
 ### [Wiki Homepage](https://github.com/DUNE/dunedb/wiki)  
 
 ### [Components](https://github.com/DUNE/dunedb/wiki/Components)  
