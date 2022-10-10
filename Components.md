@@ -1,3 +1,4 @@
+## Introduction
 Components are one of the two base entities in the database (the other being actions).  A component is defined as one of the following:
 
 * <u>a single physical object</u> (for example, a geometry board)
