@@ -29,7 +29,7 @@ In addition to the above fields, a component record may also contain one or more
 * ```data.subComponent_fullUuids``` [list of strings] : used only by **batch components**, this contains the ```componentUuid``` of all sub-components in the batch (which are generated automatically by the database upon creation of the originating batch)
 * ```data.subComponent_shortUuids``` [list of strings] : used only by **batch components**, this contains the ```shortUuid``` of all sub-components in the batch (derived directly from the values in ```data.subComponent_fullUuids```
 * ```data.subComponent_typeRecordNumbers``` [list of integers] : used only by **batch components**, this contains the ```data.typeRecordNumber``` of all sub-components in the batch
-* ```data.fromBatch``` [string] : used only by **components that are created as a batch sub-component**, this is the ```componentUuid``` of the originating batch
+* ```data.fromBatch``` [string] : used only by **sub-components of a batch component**, this is the ```componentUuid``` of the originating batch
 * ```reception``` [object] : used only by **geometry boards**, this object is automatically populated and/or updated for all geometry boards in a given 'board shipment' component when a 'board reception' action is performed on the latter
     * ```location``` [string] : the location at which this geometry board was most recently received
     * ```date``` [string] : the date and time when this geometry board was received at the location specified in ```reception.location```
