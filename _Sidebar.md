@@ -3,6 +3,5 @@
 ### [Components](https://github.com/DUNE/dunedb/wiki/Components)  
 [Introduction](https://github.com/DUNE/dunedb/wiki/Components#introduction)  
 [What can you do with components?](https://github.com/DUNE/dunedb/wiki/Components#what-can-you-do-with-components)  
-
-### [Component Record Schema](https://github.com/DUNE/dunedb/wiki/Component-Record-Schema)  
+[Component Record Fields](https://github.com/DUNE/dunedb/wiki/Component-Record-Schema)  
 
