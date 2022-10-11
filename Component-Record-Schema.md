@@ -25,7 +25,7 @@ Every component record in the database will <u>always</u> contain the fields des
 ## Optional Record Fields
 In addition to the above fields, a component record may also contain one or more of the following fields, depending on the exact circumstances of the component's creation and/or related actions.  As above, **unless otherwise indicated, all fields are automatically added and/or updated by the database when the component is created and/or edited.**
 
-* ```workflowId``` [string] : 24 alphanumeric characters, if this component was created via a [**workflow**](https://github.com/DUNE/dunedb/wiki/Workflows), this contains the ```workflowId``` of that workflow 
+* ```workflowId``` [string] : 24 alphanumeric characters, if this component was created via a **workflow**, this contains the ```workflowId``` of that workflow 
 * ```data.subComponent_fullUuids``` [list of strings] : if this component is a **batch of sub-components**, this contains the ```componentUuid``` of all sub-components (which are generated automatically by the database upon creation of the originating batch)
 * ```data.subComponent_shortUuids``` [list of strings] : if this component is a **batch of sub-components**, this contains the ```shortUuid``` of all sub-components (derived directly from the values in ```data.subComponent_fullUuids```
 * ```data.subComponent_typeRecordNumbers``` [list of integers] : if this component is a **batch of sub-components**, this contains the ```data.typeRecordNumber``` of all sub-components
