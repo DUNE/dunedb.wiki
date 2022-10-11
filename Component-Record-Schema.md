@@ -25,11 +25,11 @@ Every component record in the database will <u>always</u> contain the fields des
 ## Optional Record Fields
 In addition to the above fields, a component record may also contain one or more of the following fields, depending on the exact circumstances of the component's creation and/or related actions.  As above, **unless otherwise indicated, all fields are automatically added and/or updated by the database when the component is created and/or edited.**
 
-* ```workflowId``` [string] : 24 alphanumeric characters, if this component was created via a **workflow**, this contains the ```workflowId``` of that workflow 
-* ```data.subComponent_fullUuids``` [list of strings] : if this component is a **batch of sub-components**, this contains the ```componentUuid``` of all sub-components (which are generated automatically by the database upon creation of the originating batch)
-* ```data.subComponent_shortUuids``` [list of strings] : if this component is a **batch of sub-components**, this contains the ```shortUuid``` of all sub-components (derived directly from the values in ```data.subComponent_fullUuids```
-* ```data.subComponent_typeRecordNumbers``` [list of integers] : if this component is a **batch of sub-components**, this contains the ```data.typeRecordNumber``` of all sub-components
-* ```data.fromBatch``` [string] : if this component was created as a **sub-component of a batch**, this is the ```componentUuid``` of the originating batch
-* ```reception``` [object] : used only by **Geometry Boards**, this object is automatically populated and/or updated for all geometry boards in a given 'Board Shipment' type component when a 'Board Reception' action is performed on the latter
+* ```workflowId``` [string] : 24 alphanumeric characters, used only by **components created via workflows**, this contains the ```workflowId``` of the originating workflow 
+* ```data.subComponent_fullUuids``` [list of strings] : used only by **batch components**, this contains the ```componentUuid``` of all sub-components in the batch (which are generated automatically by the database upon creation of the originating batch)
+* ```data.subComponent_shortUuids``` [list of strings] : used only by **batch components**, this contains the ```shortUuid``` of all sub-components in the batch (derived directly from the values in ```data.subComponent_fullUuids```
+* ```data.subComponent_typeRecordNumbers``` [list of integers] : used only by **batch components**, this contains the ```data.typeRecordNumber``` of all sub-components in the batch
+* ```data.fromBatch``` [string] : used only by **components that are created as a batch sub-component**, this is the ```componentUuid``` of the originating batch
+* ```reception``` [object] : used only by **geometry boards**, this object is automatically populated and/or updated for all geometry boards in a given 'board shipment' component when a 'board reception' action is performed on the latter
     * ```location``` [string] : the location at which this geometry board was most recently received
     * ```date``` [string] : the date and time when this geometry board was received at the location specified in ```reception.location```
