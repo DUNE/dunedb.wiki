@@ -4,7 +4,7 @@ Components are one of the two base entities in the database (the other being act
 * <u>a group or assembly of physical objects</u> that can itself be considered as a singular entity (for example, a shipment of geometry boards, or a fully assembled APA).  The objects making up the group or assembly do not have to be identical, nor do they have to be single components already recorded in the database
 
 
-## Component Identifiers
+## Identifiers
 The primary identifier for any component is the **full UUID** - a 32 character long alphanumeric string of the form ```xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx```.  A component's full UUID is generated automatically by the database when that component is first created, remains uniquely associated with the component regardless of any later editing of the component record (i.e. it is common across all versions of a single component), and cannot be changed after it has been generated and associated with the component.  **The full UUID is designated as the primary component identifier because it is the only piece of information that is <u>100% guaranteed to be unique to each and every individual component</u> in the database, regardless of component type and/or any user-defined information.**
 
 A secondary component identifier is known as the **short UUID** - a 20 to 22 character long alphanumeric string, which is translated directly from the full UUID described above.  However, due to technical limitations with the software used for this translation, it cannot be guaranteed that every full UUID will correspond to a unique short UUID and/or vica versa - this is why the short UUID is designated as a 'secondary' identifier, and it should only be used as a 'backup', for when the full UUID is not available.
@@ -14,4 +14,4 @@ In fact, <u>the short UUID is never directly used by the database</u> - its only
 Depending on component type and/or user-defined information, certain components may have additional identifiers associated with them.  For example, geometry boards can be identified using their 'UKID' numbers, and each assembled APA has an associated 'DUNE PID'.  Such component-specific identifiers are created, assigned and formatted at the discretion of database managers and users, and the database development team will not attempt to control their usage.
 
 
-## Component Usage
+## Usage in the Interface
