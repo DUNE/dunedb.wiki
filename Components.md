@@ -7,7 +7,7 @@ Each individual component that is entered into the database has a corresponding 
 
 
 ## Identifiers
-#### Full UUID
+**<u>Full UUID</u>**  
 The primary identifier for any component is the **full UUID** - a 32 character long alphanumeric string of the form ```xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx```.  A component's full UUID is generated automatically by the database when that component is first created, and immediately saved into the component record.  The full UUID remains uniquely associated with the component regardless of any later editing of the component record (i.e. it is common across all versions of a single component), and cannot be changed after it has been generated and associated with the component.
 
 **The full UUID is designated as the primary component identifier because it is the only piece of information that is <u>guaranteed to be available for, and unique to, each and every individual component</u> in the database, regardless of component type and/or any user-defined information.**
