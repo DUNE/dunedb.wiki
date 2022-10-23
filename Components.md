@@ -30,7 +30,7 @@ Depending on component type and/or user-defined information, certain components 
 **<u>View a Component Information Page</u>**  
 All components in the database have a corresponding **component information page**, which displays the key information about a particular component, as well as its QR code, and a history of any actions that have been performed on it.  New actions may also be performed on the component directly from the information page as well.  **Please note that the component information page does <u>not</u> display the entire component record - only the most important and generally useful information.**
 
-Component information pages can be accessed by either clicking on any <u>$`\textcolor{blue}{\text{hyperlinked full UUID}}`$</u>, or by scanning a component QR code.
+Component information pages can be accessed by either clicking on any [hyperlinked full UUID](#), or by scanning a component QR code.
 
 
 
