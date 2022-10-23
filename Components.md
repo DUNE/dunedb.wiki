@@ -33,7 +33,7 @@ Each component in the database has a corresponding **component information page*
 Component information pages can be accessed by either clicking on any [hyperlinked](https://github.com/DUNE/dunedb/wiki/Components#in-the-interface) full UUID, or by scanning a component's QR code.
 
 **<u>View and Print QR Codes</u>**  
-If multiple component QR codes are required for printing out and/or other physical display purposes, the <img src="https://user-images.githubusercontent.com/1489680/197385304-d79c630d-d07a-44ce-bd85-344fdadf337d.png" height="10"> button found on the component information page provides a page of six QR codes for the corresponding component.  All six QR codes are identical, and the page itself is pre-formatted and arranged for best printing - the user only needs to print the page directly from their web browser.
+If multiple component QR codes are required for printing out and/or other physical display purposes, the <img src="https://user-images.githubusercontent.com/1489680/197385304-d79c630d-d07a-44ce-bd85-344fdadf337d.png" height="20"> button found on the component information page provides a page of six QR codes for the corresponding component.  All six QR codes are identical, and the page itself is pre-formatted and arranged for best printing - the user only needs to print the page directly from their web browser.
 
 
 
