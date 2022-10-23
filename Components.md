@@ -25,25 +25,21 @@ Component QR codes may be printed out, laser-etched onto a surface, and/or other
 Depending on component type and/or user-defined information, certain components may have additional identifiers associated with them.  For example, geometry boards can also be identified using their 'UKID' numbers, and each assembled APA has an associated 'DUNE PID'.  Such component-specific identifiers should be created, assigned and formatted at the discretion of database managers and users, and the database development team will not attempt to control and/or otherwise dictate their usage (although we can of course offer guidance on the most efficient approaches to such identifiers).
 
 
-## In the Interface
+## Interface Pages
 
-**<u>View a Component Information Page</u>**  
-Each component in the database has a corresponding **component information page**, which displays key information about the component, as well as its QR code and a history of any actions that have been performed on it.  New actions may also be performed on the component directly from its information page as well.  **Please note that the component information page does <u>not</u> display the entire component record - only the most important and generally useful information from it.**
+**<u>Component Information Page</u>**  
+Each component in the database has a corresponding **component information page**, which displays key information about the component, as well as its QR code and a history of any actions that have been performed on it.  New actions may also be performed on the component directly from its information page as well.  **Note that the component information page does <u>not</u> display the entire component record - only the most important and generally useful information from it.**  Component information pages can be accessed by either clicking on any [hyperlinked](https://github.com/DUNE/dunedb/wiki/Components#in-the-interface) full UUID, or by scanning a component's QR code.
 
-Component information pages can be accessed by either clicking on any [hyperlinked](https://github.com/DUNE/dunedb/wiki/Components#in-the-interface) full UUID, or by scanning a component's QR code.
-
-**<u>View a Component Record</u>**
-A component's full and complete database record may be viewed by pressing the **`[View JSON Record]`** button that can be found on any component information page, as well as various other places in the interface.  (Note that the same button is also used for viewing action and workflow database records, so context is important!)  The resulting page will show the entire JSON-formatted document for the component, but please note that **the component record <u>cannot</u> be edited from this page**.
+**<u>View a Component Record</u>**  
+A component's full and complete database record may be viewed by pressing the **`[View JSON Record]`** button that can be found on any component information page, as well as various other places in the interface.  (Note that the same button is also used in certain places for viewing action and/or workflow database records.)  The resulting page will show the entire JSON-formatted document for the component, but please note that **the component record <u>cannot</u> be edited from this page**.
 
 **<u>Edit a Component Record</u>**  
 
 
-
 **<u>View and Print QR Codes</u>**  
-If multiple component QR codes are required for printing out and/or other physical display purposes, the **`[Print a set of the component's QR codes]`** button found on the component information page provides a page of six QR codes for the corresponding component.  All six QR codes are identical, and the page itself is pre-formatted and arranged for best printing - the user only needs to print the page directly from their web browser.
-
-
-
+If multiple component QR codes are required to be printed, the **`[Print a set of the component's QR codes]`** button found on the component information page provides a page of six QR codes for the corresponding component.  All six QR codes are identical, and the page itself is pre-formatted and arranged for best layout on standard A4 paper - the user then only needs to print the page directly from their web browser.
 
 **<u>View and Print a Component Summary</u>**  
+
+
 **<u>Create a New Component of a given Type</u>**  
