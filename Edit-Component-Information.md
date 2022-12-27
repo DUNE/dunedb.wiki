@@ -1,3 +1,11 @@
-User-defined component information - that is, the information that is entered into a component's type form at creation - can be edited at any time, and as many times as needed, by pressing the **`[Edit Component]`** button found on any component information page.  This leads to the same page as is used for component creation, but now with the current component information already filled in and available to be changed.  **Only <u>user-defined component information can be edited</u> - it is not possible for users to change record information that is automatically added by the database itself.**
+The user-defined information in a particular component record - that is, the information that was entered manually by a user during the component's creation - may be edited at any time, and as many times as desired, by pressing the yellow **`[Edit Component]`** button found on that component's information page.
 
-Once all desired changes to the component information have been made and the 'Submit' button pressed, the component record will be updated, and the user will be redirected back to the component's information page.
+This redirects the user to a page similar to the following:
+
+![Edit-Component-Information](https://user-images.githubusercontent.com/1489680/209700035-e6b0fd81-5c81-43d8-a2db-95eda63993db.png)
+
+This is in fact the same interface page that is used for creating a new component, but when using it to edit a component, the red-outlined form will now be populated with any existing component information.
+
+Users may at this point change any of the fields with a white background within the red-outlined form - adding and/or removing information as desired.  Fields with a grey background cannot be changed directly, but will be automatically populated based on information entered elsewhere in the form.  **Please note that the component's type and UUID (displayed above the form) cannot be changed.**
+
+Once all desired changes have been made, the green **`[Submit Component Record]`** button at the bottom of the form must be pressed to submit the changes to the database.  If the button is faded out and does nothing if clicked, this indicates that not all required information fields have been filled. Upon a successful submission, the user will then be automatically redirected to the component's (now updated) [information page](https://github.com/DUNE/dunedb/wiki/View-Component-Information).
