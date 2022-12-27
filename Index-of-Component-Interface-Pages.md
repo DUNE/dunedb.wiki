@@ -5,4 +5,4 @@ The following is a list of all pages in the database interface relating to compo
 * [Edit Component Information](https://github.com/DUNE/dunedb/wiki/Edit-Component-Information)  
 * [View and Print Component QR Codes TBC](https://github.com/DUNE/dunedb/wiki/View-Component-QR-Codes)
 * [View and Print Component Summary TBC](https://github.com/DUNE/dunedb/wiki/View-Component-Summary)
-* [View Component JSON Record TBC](https://github.com/DUNE/dunedb/wiki/View-Component-Record)
+* [View Component JSON Record](https://github.com/DUNE/dunedb/wiki/View-Component-Record)
