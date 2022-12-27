@@ -1,4 +1,4 @@
-The following is a list of all database interface pages relating to components, together with links to their corresponding Wiki pages which provide more detailed descriptions of each interface page's usage.
+The following is a list of all pages in the database interface relating to components and component records, together with a link to each one's corresponding Wiki page which provides a more detailed description of the interface page's usage.
 
 * [Create New Component](https://github.com/DUNE/dunedb/wiki/Create-New-Component)
 * [View Component Information](https://github.com/DUNE/dunedb/wiki/View-Component-Information)
