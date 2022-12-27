@@ -1,1 +1,3 @@
-something
+A new component of a particular component type can be created by pressing the **`[Create a New Component of this Type]`** button found on various pages in the interface.  This button will **always** be associated with a single, specific component type, depending on which interface page it is found on, and leads to a page where user-defined information about the component may be entered into the (initially empty) type form.  The specific information that may be entered depends entirely on the schema of the component type form being used.  The component creation page also displays some other information relating to the component record, such as version number, type form ID and name, etc. - this information **cannot** be changed by users.
+
+Once all relevant information about the new component is entered and the 'Submit' button pressed, a new component record will be created, and the user will be redirected to the component's information page.
