@@ -1,6 +1,4 @@
-The user-defined information in a particular component record - that is, the information that was entered manually by a user during the component's creation - may be edited at any time, and as many times as desired, by pressing the yellow **`[Edit Component]`** button found on that component's [information page](https://github.com/DUNE/dunedb/wiki/View-Component-Information).
-
-This redirects the user to a page similar to the following:
+The user-defined information in a particular component record - that is, the information that was entered manually by a user during the component's creation - may be edited at any time, and as many times as desired, by pressing the yellow **`[Edit Component]`** button found on that component's [information page](https://github.com/DUNE/dunedb/wiki/View-Component-Information).  This redirects the user to a page similar to the following:
 
 ![Edit-Component-Information](https://user-images.githubusercontent.com/1489680/209700035-e6b0fd81-5c81-43d8-a2db-95eda63993db.png)
 
