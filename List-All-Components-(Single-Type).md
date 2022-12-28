@@ -1,1 +1,5 @@
-something
+This page displays a list of the 200 most recently modified (i.e. created and/or edited) components in the database, **of a single component type**. The list page corresponding to a particular component type can be accessed by clicking the corresponding [hyperlinked]() component type name on the Component Types interface page.  The 'single type' components list page looks similar to the following:
+
+![List-All-Components-(Single-Type)](https://user-images.githubusercontent.com/1489680/209849147-f8da73ff-ed95-4105-9367-2f9a9c67ea05.png)
+
+This is in fact the same interface page that is used for [listing all components across all types](https://github.com/DUNE/dunedb/wiki/List-All-Components-(All-Types)), but in this usage, all listed components now obviously have the same type.  For each one, its name (if available in the user-defined component information) or full UUID (if not), and last modification date are also shown, together with a grey button that can be used to directly [view the component's full JSON record](https://github.com/DUNE/dunedb/wiki/View-Component-JSON-Record).
