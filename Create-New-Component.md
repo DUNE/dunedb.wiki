@@ -1,6 +1,6 @@
 A new component of a particular component type can be created by pressing the blue **`[Create a New Component of this Type]`** button found on various pages in the database interface.  This button will **always** be associated with a single specific component type, which can be determined based on the context of the button.  When this button is pressed, the user will be automatically redirected to a page similar to the following:
 
-![Create-New-Component](https://user-images.githubusercontent.com/1489680/209697993-0926ef4d-fe97-40e5-9b25-9d8a657594c1.png)
+![Create-New-Component](https://user-images.githubusercontent.com/1489680/209962640-ac01e5fd-a692-4daf-9336-dd6462f6529a.png)
 
 The new component's expected type and (newly generated) full UUID are displayed at the top of the page.  Below this, the red-outlined form indicates where user-defined information about the component should be entered, with the specific layout of this form being dependent on the component type.  Required fields in the form (that is, those which **must** be filled before a component record can be entered into the database) will be indicated by a red asterisk next to the field's label.  Fields with a white background can be changed directly by the user, whereas those with a grey background cannot - these will be automatically populated based on information entered elsewhere in the form.  Additionally, depending on the specific component type in question, some fields may start with default (i.e. pre-entered) information which can be removed and/or changed as appropriate.
 
