@@ -1,5 +1,5 @@
 ## Common Record Fields
-Every component record in the database will <u>always</u> contain the fields described below.  **Unless otherwise indicated, all fields are automatically added by the database when the component record is created, or updated as appropriate when the component is edited.**
+Every component record in the database will <u>always</u> contain the fields described below.  **Unless otherwise indicated, all fields are automatically added by the database when the component is created, or updated as appropriate when the component is edited.**
 
 * ```_id``` [string] : 24 alphanumeric characters, unique to each version of every component record
 * ```recordType: "component"``` [string] : indicates what type of record this is (fixed value)
