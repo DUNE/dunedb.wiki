@@ -1,0 +1,9 @@
+The following is a list of all pages in the database interface relating to actions and action records.  Please click on the linked Wiki pages for a more detailed description of each corresponding interface page.
+
+* [List All Actions (All Types)](https://github.com/DUNE/dunedb/wiki/List-All-Actions-(All-Types))
+* [List All Actions (Single Type)](https://github.com/DUNE/dunedb/wiki/List-All-Actions-(Single-Type))
+* [Perform New Action (Unspecified Component](https://github.com/DUNE/dunedb/wiki/Perform-New-Action-(Unspecified-Component))
+* [Perform New Action (Specified Component](https://github.com/DUNE/dunedb/wiki/Perform-New-Action-(Specified-Component))
+* [View Action Information](https://github.com/DUNE/dunedb/wiki/View-Action-Information)
+* [Edit Action Information](https://github.com/DUNE/dunedb/wiki/Edit-Action-Information)  
+* [View Action JSON Record](https://github.com/DUNE/dunedb/wiki/View-Action-Record)
