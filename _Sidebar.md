@@ -1,7 +1,7 @@
 ### [Wiki Homepage](https://github.com/DUNE/dunedb/wiki)
 
 ### [Components](https://github.com/DUNE/dunedb/wiki/Components)
-[Component Record Fields](https://github.com/DUNE/dunedb/wiki/Component-Record-Fields)
+[Component Record Fields](https://github.com/DUNE/dunedb/wiki/Component-Record-Fields)  
 [Index of Component Interface Pages](https://github.com/DUNE/dunedb/wiki/Index-of-Component-Interface-Pages)
 
 ### [Actions](https://github.com/DUNE/dunedb/wiki/Actions)
