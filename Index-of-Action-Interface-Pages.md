@@ -1,4 +1,4 @@
-The following is a list of all pages in the database interface relating to actions and action records.  Please click on the linked Wiki pages for a more detailed description of each corresponding interface page.
+The following is a list of all pages in the database interface relating to actions and action records.  Please click on the links for more detailed descriptions of each one.
 
 * [List All Actions (All Types)](https://github.com/DUNE/dunedb/wiki/List-All-Actions-(All-Types))
 * [List All Actions (Single Type)](https://github.com/DUNE/dunedb/wiki/List-All-Actions-(Single-Type))
