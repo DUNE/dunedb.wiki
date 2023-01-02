@@ -1,0 +1,5 @@
+This page displays a list of the 200 most recently modified (i.e. initially performed and/or edited) actions in the database, **of a single action type**. The list page corresponding to a particular action type can be accessed by clicking the corresponding [hyperlinked]() action type name on the Action Types interface page.  The 'single type' actions list page looks similar to the following:
+
+(screeny)
+
+This is in fact the same interface page that is used for [listing all actions across all types](https://github.com/DUNE/dunedb/wiki/List-All-Actions-(All-Types)), but in this usage, all listed actions now obviously have the same type.  For each one, its ID, target component's name (if available in the user-defined component information) or full UUID (if not), and last modification date are also shown, together with a grey button that can be used to directly [view the action's full JSON record](https://github.com/DUNE/dunedb/wiki/View-Action-JSON-Record).
