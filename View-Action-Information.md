@@ -1,6 +1,6 @@
 This page allows users to view information about a single action.  A particular action's information page may be accessed by either clicking on any [hyperlinked]() action ID in the interface, or entering the action's ID into any associated action ID search box in the interface.  This will redirect the user to a page similar to the following:
 
-(screeny)
+![View-Action-Information](https://user-images.githubusercontent.com/1489680/210222167-62dc762b-1433-43f7-8395-6ec558f2de64.png)
 
 The top section of any action information page details information that is automatically assigned by the database upon the action's initial performance - its type, ID, the full UUID of the component on which it was performed (and a direct link to that component's [information page](https://github.com/DUNE/dunedb/wiki/View-Component-Information)), whether the action is part of a workflow, and details about when and by who the action's information was last modified.  A button is also available for [performing a new action](https://github.com/DUNE/dunedb/wiki/Perform-New-Action-(Unspecified-Component)) of the same type as the one being viewed on a component that is to be specified.
 
