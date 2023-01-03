@@ -2,6 +2,6 @@ A single action's complete database record may be viewed by pressing the dark gr
 
 ![View-Action-JSON-Record](https://user-images.githubusercontent.com/1489680/210222677-7ca18c51-a9de-4d73-acac-d59276d4e577.png)
 
-This is the full and complete database record of a single action - please see the [Action Record Fields](https://github.com/DUNE/dunedb/wiki/Action-Record-Fields) page of this Wiki for a full description of the possible fields that may be shown.  The record will be displayed as a JSON-formatted document - all modern browsers are capable of automatically displaying JSON-formatted documents in an easy-to-read format as shown in the image above, but older browsers and some mobile devices may not have this functionality built in.
+This is the full and complete database record of a single action - please see the [Action Record Fields](https://github.com/DUNE/dunedb/wiki/Action-Record-Fields) Wiki article for a full description of the possible fields that may be shown.  The record will be displayed as a JSON-formatted document - all modern browsers are capable of automatically displaying JSON-formatted documents in an easy-to-read format as shown in the image above, but older browsers and some mobile devices may not have this functionality built in.
 
 Please note that an action's database record **<u>cannot</u>** be edited from this page - if changes are required, users should use the [Edit Action Information](https://github.com/DUNE/dunedb/wiki/Edit-Action-Information) interface page.
