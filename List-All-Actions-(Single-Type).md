@@ -1,4 +1,4 @@
-This page displays a list of the 200 most recently modified (i.e. initially performed and/or edited) actions in the database, **of a single action type**. The list page corresponding to a particular action type can be accessed by clicking the corresponding [hyperlinked]() action type name on the Action Types interface page.  The 'single type' actions list page looks similar to the following:
+This page displays a list of the 200 most recently modified (i.e. initially performed and/or edited) actions in the database, **of a single action type**. The list page corresponding to a particular action type can be accessed by clicking the corresponding [hyperlinked]() action type name on the Action Types interface page.  The listing page looks similar to the following:
 
 ![List-All-Actions-(Single-Type)](https://user-images.githubusercontent.com/1489680/210220691-6c916e44-f5a6-45d8-92dc-dd3cdc2b02b7.png)
 
