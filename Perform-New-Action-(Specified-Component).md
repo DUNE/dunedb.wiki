@@ -7,7 +7,7 @@ This Wiki page describes the second of these options, with the first one detaile
 
 A new action of a particular action type may be directly performed on a specified component by pressing the corresponding green button (labelled by the action type's name) at the bottom of the component's [information page](https://github.com/DUNE/dunedb/wiki/View-Component-Information).  This will redirect the user to a page similar to the following:
 
-(screeny)
+![Perform-New-Action-(Spec)](https://user-images.githubusercontent.com/1489680/210389548-4a181676-91e3-4bc8-885a-bbddb1f16d7f.png)
 
 This is also the same page that the user will be redirected during the process of [performing an action on an unspecified component](https://github.com/DUNE/dunedb/wiki/Perform-New-Action-(Unspecified-Component)).
 
