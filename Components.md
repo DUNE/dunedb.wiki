@@ -1,7 +1,7 @@
 Components are one of the two base entities in the database (the other being [actions](https://github.com/DUNE/dunedb/wiki/Actions)).  A component is defined as one of the following:
 
-* <u>a single physical object</u> (for example, a geometry board)
-* <u>a group or assembly of physical objects</u> that can itself be considered as a singular entity (for example, a shipment of geometry boards, or a fully assembled APA).  The objects making up the group or assembly do not have to be identical, nor do they have to be single components already recorded in the database
+* <u>**a single physical object**</u> (for example, a geometry board)
+* <u>**a group or assembly of physical objects**</u> that can itself be considered as a singular entity (for example, a shipment of geometry boards, or a fully assembled APA).  The objects making up the group or assembly do not have to be identical, nor do they have to be single components already recorded in the database
 
 Each individual component that is entered into the database has a corresponding 'component record', which is a JSON-formatted document containing all of the information relating to the component ... whether user-defined (via the component type form) or provided automatically by the database itself.  Please see the [Component Record Fields](https://github.com/DUNE/dunedb/wiki/Component-Record-Fields) page of this Wiki for a full description of the possible information that a single component record may contain.
 
