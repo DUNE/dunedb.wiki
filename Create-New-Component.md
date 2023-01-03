@@ -1,4 +1,4 @@
-A new component of a particular component type can be created by pressing the blue **`[Create a New Component of this Type]`** button found on various pages in the database interface.  This button will **always** be associated with a single specific component type, which can be determined based on the context of the button.  When this button is pressed, the user will be automatically redirected to a page similar to the following:
+A new component of a particular component type can be created by pressing the blue **`[Create a New Component of this Type]`** button found on various pages in the database interface.  This button will **always** be associated with a single specific component type, which can be determined based on the context of the button.  The user will then be taken to a page similar to the following:
 
 ![Create-New-Component](https://user-images.githubusercontent.com/1489680/209962640-ac01e5fd-a692-4daf-9336-dd6462f6529a.png)
 
