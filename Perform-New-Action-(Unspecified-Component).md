@@ -9,4 +9,4 @@ A new action of a particular action type may be performed without specifying the
 
 (screeny)
 
-On this page, the user must then enter the target component's full UUID into the input box.  This can be either done manually, or by scanning the component's QR code as instructed.  Once a valid UUID is entered, the user will be automatically redirected to the interface page for [performing a new action on a specified component](https://github.com/DUNE/dunedb/wiki/Perform-New-Action-(Specified-Component)).
+The new action's expected type is shown at the top of this page, and the user must then enter the target component's full UUID into the input box.  This can be either done manually, or by scanning the component's QR code as instructed.  Once a valid UUID is entered, the user will be automatically redirected to the interface page for [performing a new action on a specified component](https://github.com/DUNE/dunedb/wiki/Perform-New-Action-(Specified-Component)).
