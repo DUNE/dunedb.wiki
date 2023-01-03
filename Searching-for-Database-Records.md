@@ -1,0 +1,3 @@
+As well as the various listing pages (described elsewhere in this Wiki), the database interface includes a variety of more complex 'Search' scenarios already built in.  These pages allow users to search for specific database records fitting certain criteria - for example, geometry board components that are currently located at a particular institute, or workflows that are associated with a specific component.
+
+Full descriptions of all currently available search scenarios can be found by clicking the **`Search for ...`** header in the interface's sidebar.  Below this header, the sidebar also contains direct links to each of the search scenarios.
