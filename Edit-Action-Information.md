@@ -1,6 +1,6 @@
 The user-defined information in a particular action record - that is, the information that was entered manually by a user during the action's initial performance - may be edited at any time, and as many times as desired, by pressing the yellow **`[Edit Action]`** button found on that action's [information page](https://github.com/DUNE/dunedb/wiki/View-Action-Information).  This redirects the user to a page similar to the following:
 
-(screeny)
+![Edit-Action-Information](https://user-images.githubusercontent.com/1489680/210286821-87370da7-5f53-4d94-ad98-1b8e861481b2.png)
 
 This is in fact the same interface page that is used for [performing a new action on a specified component](https://github.com/DUNE/dunedb/wiki/Perform-New-Action-(Specified-Component)), but when using it to edit an action, the red-outlined form will initially be populated with any existing action information.
 
