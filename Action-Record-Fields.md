@@ -22,6 +22,6 @@ Every action record in the database will <u>always</u> contain the fields descri
     * ```ancestor_id``` [string] : the ```_id``` string of the **previous** version of this action record (or ```null``` if this is the first version)
 
 ## Optional Record Fields
-In addition to the above fields, an action record may also contain one or more of the following fields, depending on the exact circumstances of how and from where in the interface the action is performed.  As above, **unless otherwise indicated, all fields are automatically added and/or updated by the database when the action is first performed and/or edited.**
+In addition to the above fields, an action record may also contain one or more of the following fields, depending on the action's type and from where in the interface it was performed.  As above, **unless otherwise indicated, all fields are automatically added and/or updated by the database when the action is first performed and/or edited.**
 
 * ```workflowId``` [string] : 24 alphanumeric characters, used only by **actions created via workflows**, this contains the ```workflowId``` of the originating workflow 
