@@ -5,5 +5,5 @@
  - [Index of Component Interface Pages](https://github.com/DUNE/dunedb/wiki/Index-of-Component-Interface-Pages)  
 
 ### [Actions](https://github.com/DUNE/dunedb/wiki/Actions)
- * [Action Record Fields](https://github.com/DUNE/dunedb/wiki/Action-Record-Fields)
- * [Index of Action Interface Pages](https://github.com/DUNE/dunedb/wiki/Index-of-Action-Interface-Pages)
+ - [Action Record Fields](https://github.com/DUNE/dunedb/wiki/Action-Record-Fields)
+ - [Index of Action Interface Pages](https://github.com/DUNE/dunedb/wiki/Index-of-Action-Interface-Pages)
