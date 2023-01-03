@@ -5,5 +5,5 @@ The following is a list of all pages in the database interface relating to actio
 * [Perform New Action (Unspecified Component) **TBC**](https://github.com/DUNE/dunedb/wiki/Perform-New-Action-(Unspecified-Component))
 * [Perform New Action (Specified Component) **TBC**](https://github.com/DUNE/dunedb/wiki/Perform-New-Action-(Specified-Component))
 * [View Action Information](https://github.com/DUNE/dunedb/wiki/View-Action-Information)
-* [Edit Action Information **TBC**](https://github.com/DUNE/dunedb/wiki/Edit-Action-Information)  
+* [Edit Action Information](https://github.com/DUNE/dunedb/wiki/Edit-Action-Information)  
 * [View Action JSON Record](https://github.com/DUNE/dunedb/wiki/View-Action-JSON-Record)
