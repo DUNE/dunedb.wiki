@@ -1,6 +1,6 @@
 ### [Wiki Homepage](https://github.com/DUNE/dunedb/wiki)
 
-<font size="5">[Components](https://github.com/DUNE/dunedb/wiki/Components)</font>
+<font size="7">[Components](https://github.com/DUNE/dunedb/wiki/Components)</font>
 * [Component Record Fields](https://github.com/DUNE/dunedb/wiki/Component-Record-Fields)  
 * [Index of Component Interface Pages](https://github.com/DUNE/dunedb/wiki/Index-of-Component-Interface-Pages)
 
