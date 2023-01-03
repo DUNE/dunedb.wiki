@@ -1,4 +1,4 @@
-This page displays a list of the 200 most recently modified (i.e. created and/or edited) components in the database, **of a single component type**. The list page corresponding to a particular component type can be accessed by clicking the corresponding [hyperlinked]() component type name on the Component Types interface page.  The 'single type' components list page looks similar to the following:
+This page displays a list of the 200 most recently modified (i.e. created and/or edited) components in the database, **of a single component type**. The list page corresponding to a particular component type can be accessed by clicking the corresponding [hyperlinked]() component type name on the Component Types interface page.  The listing page looks similar to the following:
 
 ![List-All-Components-(Single-Type)](https://user-images.githubusercontent.com/1489680/209962788-34fb0347-470b-433d-ac80-d165c2be3a09.png)
 
