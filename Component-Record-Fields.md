@@ -23,7 +23,7 @@ Every component record in the database will <u>always</u> contain the fields des
     * ```ancestor_id``` [string] : the ```_id``` string of the **previous** version of this component record (or ```null``` if this is the first version)
 
 ## Optional Record Fields
-In addition to the above fields, a component record may also contain one or more of the following fields, depending on the component's type, from where it was created and/or actions that have been performed on it.  As above, **unless otherwise indicated, all fields are automatically added and/or updated by the database when the component is created and/or edited.**
+In addition to the above fields, a component record may also contain one or more of the following fields, depending on the component's type, from where in the interface it was created and/or actions that have been performed on it.  As above, **unless otherwise indicated, all fields are automatically added and/or updated by the database when the component is created and/or edited.**
 
 * ```workflowId``` [string] : 24 alphanumeric characters, used only by **components created via workflows**, this contains the ```workflowId``` of the originating workflow 
 * ```data.subComponent_fullUuids``` [list of strings] : used only by **batch components**, this contains the ```componentUuid``` of all sub-components in the batch (which are also themselves generated automatically by the database upon creation of the originating batch)
