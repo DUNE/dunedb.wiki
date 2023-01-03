@@ -2,6 +2,6 @@ A single component's complete database record may be viewed by pressing the dark
 
 ![View-Component-JSON-Record](https://user-images.githubusercontent.com/1489680/209962876-cdce2358-6f7b-4919-84c4-e4ca00efe708.png)
 
-This is the full and complete database record of a single component - please see the [Component Record Fields](https://github.com/DUNE/dunedb/wiki/Component-Record-Fields) page of this Wiki for a full description of the possible fields that may be shown.  The record will be displayed as a JSON-formatted document - all modern browsers are capable of automatically displaying JSON-formatted documents in an easy-to-read format as shown in the image above, but older browsers and some mobile devices may not have this functionality built in.
+This is the full and complete database record of a single component - please see the [Component Record Fields](https://github.com/DUNE/dunedb/wiki/Component-Record-Fields) Wiki article for a full description of the possible fields that may be shown.  The record will be displayed as a JSON-formatted document - all modern browsers are capable of automatically displaying JSON-formatted documents in an easy-to-read format as shown in the image above, but older browsers and some mobile devices may not have this functionality built in.
 
 Please note that a component's database record **<u>cannot</u>** be edited from this page - if changes are required, users should use the [Edit Component Information](https://github.com/DUNE/dunedb/wiki/Edit-Component-Information) interface page.
