@@ -1,6 +1,7 @@
 ### General Information
  - User Accounts
  - User Roles and Permissions
+ - Searching for Database Records
 
 ### Entity Types and Type Forms
  - Introduction
@@ -20,6 +21,3 @@
  - Introduction
  - Workflow Record Fields
  - Index of Workflow Interface Pages
-
-### Searching for Database Records
-
