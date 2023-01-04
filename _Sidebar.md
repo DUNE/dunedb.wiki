@@ -17,7 +17,7 @@
  - [Index of Action Interface Pages](https://github.com/DUNE/dunedb/wiki/Index-of-Action-Interface-Pages)
 
 ### Workflows
- - Introduction
+ - [Introduction](https://github.com/DUNE/dunedb/wiki/Workflows)
  - Workflow Record Fields
  - Index of Workflow Interface Pages
 
