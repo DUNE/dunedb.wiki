@@ -1,6 +1,5 @@
 ### General Information
- - User Accounts
- - User Roles and Permissions
+ - [User Accounts](https://github.com/DUNE/dunedb/wiki/User-Accounts)
  - [Searching for Database Records](https://github.com/DUNE/dunedb/wiki/Searching-for-Database-Records)
 
 ### Entity Types and Type Forms
