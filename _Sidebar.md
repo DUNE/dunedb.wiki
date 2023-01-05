@@ -18,7 +18,7 @@
 
 ### Workflows
  - [Introduction](https://github.com/DUNE/dunedb/wiki/Workflows)
- - [Workflow Record Fields **(WIP)**](https://github.com/DUNE/dunedb/wiki/Workflow-Record-Fields)
- - Index of Workflow Interface Pages
+ - [Workflow Record Fields](https://github.com/DUNE/dunedb/wiki/Workflow-Record-Fields)
+ - [Index of Workflow Interface Pages **(WIP)**](https://github.com/DUNE/dunedb/wiki/Index-of-Workflow-Interface-Pages)
 
 <br>
