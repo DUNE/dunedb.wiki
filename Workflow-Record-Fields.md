@@ -9,10 +9,10 @@ Every workflow record in the database will <u>always</u> contain the fields desc
 * ```data``` [object] : this is not used by workflows, but its presence is still required due to the way the database's code works
     * ```data.submit: true``` [bool] : a flag to confirm submission of the record to the database (fixed value)
 * ```path``` [array of objects] : details about the workflow steps, with each step being an object in this array
-    * ```path[x].type``` [string] : the type of entity associated with step ```x``` ... either ```"component"``` if ```x = 0```, or ```"action"``` otherwise
-    * ```path[x].formName``` [string] : the component or action type form name being used by the entity associated with step ```x```
+    * ```path[x].type``` [string] : the type of entity associated with step ```x``` (either ```"component"``` if ```x = 0```, or ```"action"``` otherwise)
+    * ```path[x].formName``` [string] : the component or action type form name used by the entity associated with step ```x```
     * ```path[x].advice``` [string] : optional additional advice for completing step ```x``` (this is generally not necessary, and therefore this sub-field appears as an empty string)
-    * ```path[x].result``` [string] : the result of completing step ```x``` ... either a component's full UUID if ```path[x].type = "component"``` or an action ID if ```path[x].type = "action"```
+    * ```path[x].result``` [string] : the result of completing step ```x``` (either a component's full UUID if ```path[x].type = "component"``` or an action ID if ```path[x].type = "action"```)
 * ```insertion``` [object] :
     * ```insertion.insertDate``` [string] : the date and time when the workflow record was last edited
     * ```insertion.ip``` [string] : the IP address of the device from which the workflow record was last edited
