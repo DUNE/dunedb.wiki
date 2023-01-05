@@ -1,0 +1,7 @@
+The user-defined information in a particular workflow record - that is, the information that was entered manually by a user during the workflow's creation - may be edited at any time, and as many times as desired, by pressing the yellow **`[Edit Workflow]`** button found on that workflow's [information page](https://github.com/DUNE/dunedb/wiki/View-Workflow-Information).  This redirects the user to a page similar to the following:
+
+![Edit-Workflow-Information](https://user-images.githubusercontent.com/1489680/210823782-a22fa49a-18fc-46db-a9ce-cde469f57f29.png)
+
+This is in fact the same interface page that is used for [creating a new workflow](https://github.com/DUNE/dunedb/wiki/Create-New-Workflow).  As with that usage, at the time of this writing (December 2022), none of the workflow types currently in the database actually require any user-defined information - hence the red-outlined form, which would normally indicate the editable user-defined information, is empty (as seen in the image above).  **Please note that the workflow's type (displayed above the form) cannot be changed.**
+
+The user only needs to press the green **`[Submit Workflow Record]`** button to submit the (probably unchanged!) workflow to the database. Upon a successful submission, the user will then be automatically redirected to the workflow's (also probably unchanged!) [information page](https://github.com/DUNE/dunedb/wiki/View-Workflow-Information).
