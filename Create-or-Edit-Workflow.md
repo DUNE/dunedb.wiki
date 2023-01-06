@@ -6,7 +6,7 @@ Both of these activities share the same interface page, which looks similar to t
 
 ![Create-New-Workflow](https://user-images.githubusercontent.com/1489680/210821815-a2ad627f-f445-4c87-be74-fec2cfb89854.png)
 
-The workflow's type is displayed at the top of the page - **please note that this cannot be changed**.  Below this, the red-outlined form indicates the workflow type form where user-defined information about the workflow should be entered.  **However, at the time of this writing (January 2023), none of the workflow types currently being used in the database actually require any user-defined information - hence the type form is empty (as seen in the image above).**
+The workflow's type is displayed at the top of the page - **please note that this cannot be changed**.  Below this, the red-outlined form indicates the workflow type form where user-defined information about the workflow should be entered.  **However, at the time of this writing (January 2023), <u>none of the workflow types currently being used in the database actually require any user-defined information</u> - hence the type form is empty (as seen in the image above).**
 
 The user only needs to press the green **`[Submit Workflow Record]`** button to save the workflow into the database.  Upon a successful submission, the user will then be automatically redirected to the workflow's [information page](https://github.com/DUNE/dunedb/wiki/View-Workflow-Information).
 
