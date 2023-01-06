@@ -1,9 +1,0 @@
-The user-defined information in a particular action record - that is, the information that was entered manually by a user during the action's initial performance - may be edited at any time, and as many times as desired, by pressing the yellow **`[Edit Action]`** button found on that action's [information page](https://github.com/DUNE/dunedb/wiki/View-Action-Information).  This redirects the user to a page similar to the following:
-
-![Edit-Action-Information](https://user-images.githubusercontent.com/1489680/210286821-87370da7-5f53-4d94-ad98-1b8e861481b2.png)
-
-This is in fact the same interface page that is used for [performing a new action on a specified component](https://github.com/DUNE/dunedb/wiki/Perform-New-Action-(Specified-Component)), but when using it to edit an action, the red-outlined form will be pre-populated with any existing action information.
-
-The user may at this point change any of the fields with a white background within the red-outlined form - adding and/or removing information as desired.  Fields with a grey background cannot be changed directly, but will be automatically populated based on information entered elsewhere in the form.  **Please note that the action's type and the target component's UUID (displayed above the form) cannot be changed.**
-
-Once all desired changes have been made, the green **`[Submit Action Record]`** button at the bottom of the form must be pressed to submit the changes to the database.  If the button is faded out and does nothing if pressed, this indicates that not all required information fields (denoted by red asterisks) have been filled. Upon a successful submission, the user will then be automatically redirected to the action's (now updated) [information page](https://github.com/DUNE/dunedb/wiki/View-Action-Information).
