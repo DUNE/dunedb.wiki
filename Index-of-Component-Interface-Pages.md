@@ -2,7 +2,7 @@ The following is a list of all pages in the database interface relating to compo
 
 * [List All Components (All Types)](https://github.com/DUNE/dunedb/wiki/List-All-Components-(All-Types))
 * [List All Components (Single Type)](https://github.com/DUNE/dunedb/wiki/List-All-Components-(Single-Type))
-* [List All Component Types **(WIP)**](https://github.com/DUNE/dunedb/wiki/List-All-Component-Types)
+* [List All Component Types](https://github.com/DUNE/dunedb/wiki/List-All-Component-Types)
 * [Create or Edit Component Type Form **(WIP)**](https://github.com/DUNE/dunedb/wiki/Create-or-Edit-Component-Type-Form)
 * [Create or Edit Component](https://github.com/DUNE/dunedb/wiki/Create-or-Edit-Component)
 * [View Component Information](https://github.com/DUNE/dunedb/wiki/View-Component-Information)
