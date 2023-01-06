@@ -4,7 +4,7 @@ An existing workflow type form may be edited at any time, and as many times as d
 
 The same interface page is used to both create new type forms and edit existing ones, and it looks similar to the following:
 
-(screeny)
+![Create-or-Edit-Workflow-Type-Form](https://user-images.githubusercontent.com/1489680/211108231-4659e754-5648-4596-af01-f6a548f21acf.png)
 
 The top section of the page shows general information about the workflow type - its name, ID, when it was last edited and by who, recommended component type(s), and any user-specified tags.  Some of these fields may be edited directly - these are denoted by a white background.  Fields with a grey background cannot be changed by the user - they are either fixed (in the case of the type form ID) or will be automatically changed by the database upon successful submission of the type form.
 
