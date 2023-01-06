@@ -4,7 +4,7 @@ The user-defined information in a particular component record - that is, the inf
 
 Both of these activities share the same interface page, which looks similar to the following:
 
-![Create-Edit-Component](https://user-images.githubusercontent.com/1489680/209962640-ac01e5fd-a692-4daf-9336-dd6462f6529a.png)
+![Create-or-Edit-Component](https://user-images.githubusercontent.com/1489680/209962640-ac01e5fd-a692-4daf-9336-dd6462f6529a.png)
 
 The component's type and full UUID are displayed at the top of the page - **please note that these cannot be changed**.  Below this, the red-outlined box indicates the component type form where user-defined information about the component should be entered, with its specific layout being dependent on the component type.  If this page is being used to edit a component's information, the fields in the type form will be pre-populated with any existing user-defined information already present in the component record.  Otherwise, the fields will begin with their default values.
 
