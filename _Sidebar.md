@@ -1,6 +1,6 @@
 ### General Information
  - [User Accounts](https://github.com/DUNE/dunedb/wiki/User-Accounts)
- - [Record Types and Type Forms](https://github.com/DUNE/dunedb/wiki/Record-Types-and-Type-Forms)
+ - [Entities, Records and Entity Types](https://github.com/DUNE/dunedb/wiki/Entities,-Records-and-Entity-Types)
  - [Searching for Records](https://github.com/DUNE/dunedb/wiki/Searching-for-Records)
 
 ### Components
