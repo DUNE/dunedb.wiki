@@ -1,10 +1,7 @@
 ### General Information
  - [User Accounts](https://github.com/DUNE/dunedb/wiki/User-Accounts)
- - [Searching for Database Records](https://github.com/DUNE/dunedb/wiki/Searching-for-Database-Records)
-
-### Entity Types and Type Forms
- - Introduction
- - Index of Entity Type Interface Pages
+ - [Record Types and Type Forms](https://github.com/DUNE/dunedb/wiki/Record-Types-and-Type-Forms)
+ - [Searching for Records](https://github.com/DUNE/dunedb/wiki/Searching-for-Records)
 
 ### Components
  - [Introduction](https://github.com/DUNE/dunedb/wiki/Components)
