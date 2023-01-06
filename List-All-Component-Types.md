@@ -2,7 +2,7 @@ This page lists all currently available component types in the database.  It als
 
 The listing page looks similar to the following:
 
-(screeny)
+![List-All-Component-Types](https://user-images.githubusercontent.com/1489680/211010340-34c04585-39b0-4a68-8e1b-87f371e3d5b2.png)
 
 At the very top of the page is a yellow **`[Create New Component Type Form]`** button.  If pressed, a popup will prompt the user for an ID string to assign to the new type form, and once this is confirmed, the user will be automatically redirected to the page for [creating a new component type form](https://github.com/DUNE/dunedb/wiki/Create-or-Edit-Component-Type-Form).  **Please note that creating new component type forms can only be done by users with the '<u>manager</u>' role.**
 
