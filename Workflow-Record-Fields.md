@@ -1,18 +1,18 @@
-Every workflow record in the database will <u>always</u> contain the fields described below.  **Unless otherwise indicated, all fields are automatically added by the database when the workflow is created, or updated as appropriate when the workflow is edited and/or a workflow step is completed.**
+Every workflow record in the database will <u>always</u> contain the fields described below.  **Unless otherwise indicated, all fields are automatically added and/or updated by the database when the workflow is created or edited, and/or when a workflow step is completed.**
 
 * ```_id``` [string] : 24 alphanumeric characters, unique to each version of every workflow record
 * ```recordType: "workflow"``` [string] : indicates what type of record this is (fixed value)
 * ```workflowId``` [string] : 24 alphanumeric characters, identical across all versions of a single workflow record
 * ```typeFormId``` [string] : the type form ID, value dependent on which workflow type form is used to create the workflow
 * ```typeFormName``` [string] : the type form name, value dependent on the ```typeFormId``` above
-* ```status``` [string]: the current status of the workflow, either ```"In Progress"``` if at least one workflow step is still to be completed, or ```"Complete"``` if all steps are complete
-* ```data``` [object] : this is not used by workflows, but its presence is still required due to the way the database's code works
+* ```status``` [string]: the current status of the workflow, either ```"In Progress"``` if at least one workflow step is still to be completed, or ```"Complete"``` if all steps have been completed
+* ```data``` [object] : this is not used by any current workflow types, but its presence is still required due to the way the database's code works
     * ```data.submit: true``` [bool] : a flag to confirm submission of the record to the database (fixed value)
-* ```path``` [array of objects] : details about the workflow steps, with each step being an object in this array
-    * ```path[x].type``` [string] : the type of entity associated with step ```x``` (either ```"component"``` if ```x = 0```, or ```"action"``` otherwise)
-    * ```path[x].formName``` [string] : the component or action type form name used by the entity associated with step ```x```
+* ```path``` [array of objects] : the workflow steps, with each step being an object `path[x]` in this array
+    * ```path[x].type``` [string] : the kind of entity associated with step ```x``` (either ```"component"``` if ```x = 0```, or ```"action"``` for ```x > 0```)
+    * ```path[x].formName``` [string] : the name of the type form used by the component or action associated with step ```x```
     * ```path[x].advice``` [string] : optional additional advice for completing step ```x``` (this is generally not necessary, and therefore this sub-field usually appears as an empty string)
-    * ```path[x].result``` [string] : the result of completing step ```x``` (either a component's full UUID if ```path[x].type = "component"``` or an action ID if ```path[x].type = "action"```)
+    * ```path[x].result``` [string] : the result of completing step ```x``` (a component's full UUID if ```path[x].type = "component"``` or an action ID if ```path[x].type = "action"```)
 * ```insertion``` [object] :
     * ```insertion.insertDate``` [string] : the date and time when the workflow record was last edited
     * ```insertion.ip``` [string] : the IP address of the device from which the workflow record was last edited
