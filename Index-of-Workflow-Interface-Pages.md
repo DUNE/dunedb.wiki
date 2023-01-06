@@ -4,6 +4,6 @@ The following is a list of all pages in the database interface relating to workf
 * [List All Workflows (Single Type)](https://github.com/DUNE/dunedb/wiki/List-All-Workflows-(Single-Type))
 * List All Workflow Types
 * Create or Edit Workflow Type Form and Steps
-* [Create or Edit Workflow **(WIP)**](https://github.com/DUNE/dunedb/wiki/Create-or-Edit-Workflow)
+* [Create or Edit Workflow](https://github.com/DUNE/dunedb/wiki/Create-or-Edit-Workflow)
 * [View Workflow Information and Perform Workflow Steps **(WIP)**](https://github.com/DUNE/dunedb/wiki/View-Workflow-Information)
 * [View Workflow JSON Record](https://github.com/DUNE/dunedb/wiki/View-Workflow-JSON-Record)
