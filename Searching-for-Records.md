@@ -1,0 +1,3 @@
+As well as the various listing pages (described elsewhere in this Wiki), the interface includes a handful of more specific search scenarios already built in.  These allow users to search for any and all records matching certain user-defined criteria - for example, geometry board components that are currently located at a particular institution, or workflows that are associated with a specific component.
+
+Detailed and up-to-date descriptions of all currently available search scenarios can be found by clicking the **`Search for ...`** header in the interface sidebar.  The sidebar also contains direct links to each of the search scenarios, located below the aforementioned header.
