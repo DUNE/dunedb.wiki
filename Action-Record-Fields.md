@@ -1,5 +1,5 @@
 ## Common Record Fields
-Every action record in the database will <u>always</u> contain the fields described below.  **Unless otherwise indicated, all fields are automatically added by the database when the action is first performed, or updated as appropriate when the action is edited.**
+Every action record in the database will <u>always</u> contain the fields described below.  **Unless otherwise indicated, all fields are automatically added and/or updated by the database when the action is performed or edited.**
 
 * ```_id``` [string] : 24 alphanumeric characters, unique to each version of every action record
 * ```recordType: "action"``` [string] : indicates what type of record this is (fixed value)
@@ -7,7 +7,7 @@ Every action record in the database will <u>always</u> contain the fields descri
 * ```typeFormId``` [string] : the type form ID, value dependent on which action type form is used to perform the action
 * ```typeFormName``` [string] : the type form name, value dependent on the ```typeFormId``` above
 * ```componentUuid``` [string] : 32 alphanumeric characters, the full UUID of the component on which this action was performed
-* ```data``` [object] : <u>**information about the action that is entered by the user into the action type form during initial action performance and/or later editing**</u>, except for the following sub-fields which are automatically set by the database:
+* ```data``` [object] : <u>**contains the 'user-defined information' entered into the action type form when the action is first performed and/or later edited**</u>, except for the following sub-fields which are automatically set by the database:
     * ```data.submit: true``` [bool] : a flag to confirm submission of the record to the database (fixed value)
 * ```insertion``` [object] :
     * ```insertion.insertDate``` [string] : the date and time when the action record was last edited
@@ -22,6 +22,6 @@ Every action record in the database will <u>always</u> contain the fields descri
     * ```ancestor_id``` [string] : the ```_id``` string of the **previous** version of this action record (or ```null``` if this is the first version)
 
 ## Optional Record Fields
-In addition to the above fields, an action record may also contain one or more of the following fields, depending on the action's type and from where in the interface it was performed.  As above, **unless otherwise indicated, all fields are automatically added and/or updated by the database when the action is first performed and/or edited.**
+In addition to the above fields, an action record may also contain one or more of the following fields, depending on the action type and from where in the interface it was first performed.  As above, **unless otherwise indicated, all fields are automatically added and/or updated by the database when the action is performed or edited**
 
 * ```workflowId``` [string] : 24 alphanumeric characters, used only by **actions created via workflows**, this contains the ```workflowId``` of the originating workflow 
