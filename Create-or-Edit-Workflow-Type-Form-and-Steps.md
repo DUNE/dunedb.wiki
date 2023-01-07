@@ -10,13 +10,7 @@ The top section of the page shows general information about the workflow type - 
 
 The red-outlined box making up the second section of the page indicates where the type form should be constructed.  A number of pre-built form components are available for the user to make use of, such as single- and multi-line text fields, number fields, checkboxes, etc.  These can all be found in the dropdown menus in the left-side panel of the box, and the desired form components can be dragged out to the main area of the box and arranged as desired.  **Please contact the admin team at <u>**dune-fd-apa-db@fnal.gov**</u> if you would like more information about creating and editing workflow type forms - there are a lot of details and subtle intricacies behind this process that cannot easily be explained in this Wiki article.**
 
-
-<br>
-<br>
-**creating steps**
-<br>
-<br>
-
+Below the type form box is a table that allows the user to create and/or edit the workflow path - that is, the steps associated with this workflow type.  Each row in the table is a single step, and at minimum it must be assigned an 'Entity Type' (```component``` for the first step, and ```action``` for all others) and a 'Type Form Name' (corresponding to the specific component or action type that the step is associated with).  Optional advice for completing the step may also be provided.  (The 'Result' column is not used on this page, but must still be present in the table here as a placeholder.)  Any number of steps may be added to the workflow path using the blue **`[Add New Step]`** button, and their order may be easily rearranged in-situ by dragging the left-most symbol of each row up or down to the desired place.
 
 Once the user is satisfied with the construction and layout of the type form and workflow steps, they must press the green **`[Submit Changes]`** button below the list of steps to save both into the database.  Upon a successful submission, the user will then be automatically returned to the [List All Workflow Types](https://github.com/DUNE/dunedb/wiki/List-All-Workflow-Types) page.
 
