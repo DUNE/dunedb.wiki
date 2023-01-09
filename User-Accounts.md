@@ -9,7 +9,7 @@ Please note that we do not allow multiple user accounts for a single person.  Pl
 
 Once the team has received this information, your account will be set up for you with a temporary password, and you will receive an email (at the address you specified in your request) inviting you to change this password to one of your own choosing.  **You do not need to know the temporary password in order change it**, so please go ahead and do that as soon as possible.  Once this is done, you will be able to access the interface by browsing to <u>**https://apa.dunedb.org**</u>, pressing the blue **`Login or Sign Up`** button, and entering your email address and password at the prompt.
 
-Once you are able to access the database interface, you may view your account details at any time by clicking the **`Profile`** button in the top-right corner of any page.
+Once you are able to access the database interface, you may view your account details at any time by clicking the **`Account`** button in the top-right corner of any page.
 
 ## Roles and Permissions
 
