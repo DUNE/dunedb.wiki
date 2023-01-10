@@ -7,6 +7,6 @@ This Wiki article describes the first of these options, with the second one deta
 
 A new action of a particular action type may be performed without first specifying the component by pressing the corresponding blue **`[Perform Action on Component]`** button on the [List All Action Types](https://github.com/DUNE/dunedb/wiki/List-All-Action-Types) interface page.  The user will then be taken to the following page:
 
-![Perform-New-Action-(Unspec)](https://user-images.githubusercontent.com/1489680/210389406-d9587e7a-4f25-47c0-9ff0-afd7a64f5a00.png)
+![Perform-Action-(Unspec)](https://user-images.githubusercontent.com/1489680/211599192-58750e65-8172-460e-96b4-95b4fe2861f7.png)
 
 The action's type is shown at the top of the page.  The user must now enter the intended component's full UUID into the input box.  This can be either done manually, or by scanning the component's QR code as instructed.  Once a valid UUID is entered, the user will be automatically redirected to the interface page for [performing an action on a specified component](https://github.com/DUNE/dunedb/wiki/Perform-or-Edit-Action-(Specified-Component)).
