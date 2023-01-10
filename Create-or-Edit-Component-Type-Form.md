@@ -4,7 +4,7 @@ An existing component type form may be edited at any time, and as many times as 
 
 The same interface page is used to both create new type forms and edit existing ones, and it looks similar to the following:
 
-![Create-or-Edit-Component-Type-Form](https://user-images.githubusercontent.com/1489680/211015315-710f5d92-3d74-469c-b4dc-f1df10a91a34.png)
+![Create-Edit-Component-Type-Form](https://user-images.githubusercontent.com/1489680/211597690-3714e47d-a594-41cb-9298-6ef5f4f24cb6.png)
 
 The top section of the page shows general information about the component type - its name, ID, when it was last edited and by who, whether or not it is a 'batch' type, and any user-specified tags.  Some of these fields may be edited directly - these are denoted by a white background.  Fields with a grey background cannot be changed by the user - they are either fixed (in the case of the type form ID) or will be automatically changed by the database upon successful submission of the type form.
 
