@@ -11,7 +11,7 @@ The user-defined information in a particular action record - that is, the inform
 
 Both of these activities share the same interface page, which looks similar to the following:
 
-![Perform-New-Action-(Spec)](https://user-images.githubusercontent.com/1489680/210389548-4a181676-91e3-4bc8-885a-bbddb1f16d7f.png)
+![Perform-Edit-Action](https://user-images.githubusercontent.com/1489680/211599308-c48b98ba-9fa7-46d7-9abb-4f7e2c83f2dc.png)
 
 This is also the same page that the user will eventually end up at when [performing an action on an unspecified component](https://github.com/DUNE/dunedb/wiki/Perform-Action-(Unspecified-Component)).
 
