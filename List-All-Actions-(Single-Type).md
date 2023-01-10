@@ -2,7 +2,7 @@ This page displays a list of the 200 most recently performed and/or edited actio
 
 The listing page looks similar to the following:
 
-![List-All-Actions-(Single-Type)](https://user-images.githubusercontent.com/1489680/210220691-6c916e44-f5a6-45d8-92dc-dd3cdc2b02b7.png)
+![List-All-Actions-(Single-Type)](https://user-images.githubusercontent.com/1489680/211598344-02aa70a7-ba3d-44af-9353-3566f51856e8.png)
 
 This is in fact the same page that is used for [listing all actions across all types](https://github.com/DUNE/dunedb/wiki/List-All-Actions-(All-Types)), but in this instance, all listed actions now obviously have the same type.  For each one, its ID, associated component's name (if available in its user-defined information) or full UUID (if not), and last modification date are also shown, together with a dark grey button that can be used to directly [view the action's full JSON record](https://github.com/DUNE/dunedb/wiki/View-Action-JSON-Record).
 
