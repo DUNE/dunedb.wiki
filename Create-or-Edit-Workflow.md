@@ -4,7 +4,7 @@ The user-defined information in a particular workflow record - that is, the info
 
 Both of these activities share the same interface page, which looks similar to the following:
 
-![Create-New-Workflow](https://user-images.githubusercontent.com/1489680/210821815-a2ad627f-f445-4c87-be74-fec2cfb89854.png)
+![Create-Edit-Workflow](https://user-images.githubusercontent.com/1489680/211597847-5289b554-8b3d-43a7-b792-7d1e4b627078.png)
 
 The workflow's type is displayed at the top of the page - **please note that this cannot be changed**.  Below this, the red-outlined form indicates the workflow type form where user-defined information about the workflow should be entered.  **However, at the time of this writing (January 2023), <u>none of the workflow types currently being used in the database actually require any user-defined information</u> - hence the type form is empty (as seen in the image above).**
 
