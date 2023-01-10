@@ -2,7 +2,7 @@ This page allows users to view information about a single component.  A particul
 
 A component's information page looks similar to the following:
 
-![View-Component-Information](https://user-images.githubusercontent.com/1489680/209962836-ff6f1cbb-3b96-4526-8777-0c1fe4157cee.png)
+![View-Component-Information](https://user-images.githubusercontent.com/1489680/211599760-747759ea-5cbd-4634-acbc-ac53e03b2637.png)
 
 The top section of the page always shows common information about the component regardless of its type - its type name, full UUID, whether it is part of a batch and/or workflow, its QR code, and details about when and by who the component's information was last modified.  If the component has been given a human-readable name in its user-defined information, it will also be displayed here.  Buttons are also available for [creating a new component](https://github.com/DUNE/dunedb/wiki/Create-New-Component) of the same type as the one being viewed, and for copying the full UUID to the user's device clipboard, if it is needed elsewhere.
 
