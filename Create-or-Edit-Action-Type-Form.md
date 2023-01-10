@@ -4,7 +4,7 @@ An existing action type form may be edited at any time, and as many times as des
 
 The same interface page is used to both create new type forms and edit existing ones, and it looks similar to the following:
 
-![Create-or-Edit-Action-Type-Form](https://user-images.githubusercontent.com/1489680/211049037-2ce83bea-0efb-4441-b3e6-5211f2e879db.png)
+![Create-Edit-Action-Type-Form](https://user-images.githubusercontent.com/1489680/211597414-2b143bba-9d2e-4c7b-b47a-5e4621e4bae2.png)
 
 The top section of the page shows general information about the action type - its name, ID, when it was last edited and by who, recommended component type(s), and any user-specified tags.  Some of these fields may be edited directly - these are denoted by a white background.  Fields with a grey background cannot be changed by the user - they are either fixed (in the case of the type form ID) or will be automatically changed by the database upon successful submission of the type form.
 
