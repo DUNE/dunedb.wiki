@@ -2,7 +2,7 @@ This page allows users to view information about a single workflow and perform w
 
 A workflow's information page looks similar to the following:
 
-![View-Workflow-Information](https://user-images.githubusercontent.com/1489680/210890836-08226984-65f7-4377-863b-89e922412c7d.png)
+![View-Workflow-Information](https://user-images.githubusercontent.com/1489680/211599966-621e8bcc-58e5-4431-966a-10fd05fdaacf.png)
 
 The top section of the page always shows common information about the workflow regardless of its type - its type name, ID, current status, and details about when and by who the workflow's information was last modified.
 
