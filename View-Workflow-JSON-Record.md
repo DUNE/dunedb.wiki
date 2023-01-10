@@ -2,7 +2,7 @@ A single workflow's JSON record may be viewed by pressing the dark grey **`[View
 
 Upon pressing the button, a <u>new browser tab or window will be opened</u>, showing the user a page similar to the following:
 
-![View-Workflow-JSON-Record](https://user-images.githubusercontent.com/1489680/210825762-27bba5f2-22eb-424a-af5a-8ddff29fb634.png)
+![View-Workflow-Record](https://user-images.githubusercontent.com/1489680/211600050-28365ac6-aa1c-4447-b1a8-982f98a0ada4.png)
 
 This is the full and complete database record of a single workflow - please see the [Workflow Record Fields](https://github.com/DUNE/dunedb/wiki/Workflow-Record-Fields) Wiki article for descriptions of the possible fields that may be shown.  All modern browsers are capable of automatically displaying JSON-formatted documents in an easy-to-read format (such as in the image above), but older browsers and some mobile devices may not have this functionality built in - in which case, the record will be displayed as plain text.
 
