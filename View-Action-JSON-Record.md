@@ -2,7 +2,7 @@ A single action's JSON record may be viewed by pressing the dark grey **`[View J
 
 Upon pressing the button, a <u>new browser tab or window will be opened</u>, showing the user a page similar to the following:
 
-![View-Action-JSON-Record](https://user-images.githubusercontent.com/1489680/210222677-7ca18c51-a9de-4d73-acac-d59276d4e577.png)
+![View-Action-Information](https://user-images.githubusercontent.com/1489680/211599601-5e472587-472b-4513-8822-ea7189099032.png)
 
 This is the full and complete database record of a single action - please see the [Action Record Fields](https://github.com/DUNE/dunedb/wiki/Action-Record-Fields) Wiki article for descriptions of the possible fields that may be shown.  All modern browsers are capable of automatically displaying JSON-formatted documents in an easy-to-read format (such as in the image above), but older browsers and some mobile devices may not have this functionality built in - in which case, the record will be displayed as plain text.
 
