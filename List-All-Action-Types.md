@@ -2,7 +2,7 @@ This page lists all currently available action types in the database.  It also a
 
 The listing page looks similar to the following:
 
-![List-All-Action-Types](https://user-images.githubusercontent.com/1489680/211047773-722d7f55-0bb0-4299-85ba-71187f455c10.png)
+![List-All-Action-Types](https://user-images.githubusercontent.com/1489680/211598127-cb4684c5-ee12-4886-85e9-a583077e8003.png)
 
 At the very top of the page is a yellow **`[Create New Action Type Form]`** button.  If pressed, a popup will prompt the user for an ID string to assign to the new type form, and once this is confirmed, the user will be automatically redirected to the page for [creating a new action type form](https://github.com/DUNE/dunedb/wiki/Create-or-Edit-Action-Type-Form).  **Please note that creating new action type forms can only be done by users with the '<u>manager</u>' role.**
 
