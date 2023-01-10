@@ -2,7 +2,7 @@ A single component's JSON record may be viewed by pressing the dark grey **`[Vie
 
 Upon pressing the button, a <u>new browser tab or window will be opened</u>, showing the user a page similar to the following:
 
-![View-Component-JSON-Record](https://user-images.githubusercontent.com/1489680/209962876-cdce2358-6f7b-4919-84c4-e4ca00efe708.png)
+![View-Component-Record](https://user-images.githubusercontent.com/1489680/211599867-196612ef-2dac-4b66-8301-a1a1a93aeee2.png)
 
 This is the full and complete database record of a single component - please see the [Component Record Fields](https://github.com/DUNE/dunedb/wiki/Component-Record-Fields) Wiki article for descriptions of the possible fields that may be shown.  All modern browsers are capable of automatically displaying JSON-formatted documents in an easy-to-read format (such as in the image above), but older browsers and some mobile devices may not have this functionality built in - in which case, the record will be displayed as plain text.
 
