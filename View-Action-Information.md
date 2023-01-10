@@ -2,7 +2,7 @@ This page allows users to view information about a single action.  A particular 
 
 An action's information page looks similar to the following:
 
-![View-Action-Information](https://user-images.githubusercontent.com/1489680/210222167-62dc762b-1433-43f7-8395-6ec558f2de64.png)
+![View-Action-Information](https://user-images.githubusercontent.com/1489680/211599475-90fe6534-a20c-4539-ba3a-f82a92a47ad4.png)
 
 The top section of the page always shows common information about the action regardless of its type - its type name, ID, the full UUID of the component on which it was performed (and a direct link to that component's [information page](https://github.com/DUNE/dunedb/wiki/View-Component-Information)), whether the action is part of a workflow, and details about when and by who the action's information was last modified.  A button is also available for [performing a new action](https://github.com/DUNE/dunedb/wiki/Perform-Action-(Unspecified-Component)) of the same type as the one being viewed.
 
