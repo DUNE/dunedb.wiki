@@ -2,7 +2,7 @@ This page lists all currently available workflow types in the database.  It also
 
 The listing page looks similar to the following:
 
-![List-All-Workflow-Types](https://user-images.githubusercontent.com/1489680/211074196-a951e512-8eff-4ec8-82b7-2e47c6f8a793.png)
+![List-All-Workflow-Types](https://user-images.githubusercontent.com/1489680/211598842-63ace14a-a84d-49da-9cfb-2be7ed48b838.png)
 
 At the very top of the page is a yellow **`[Create New Workflow Type Form]`** button.  If pressed, a popup will prompt the user for an ID string to assign to the new type form, and once this is confirmed, the user will be automatically redirected to the page for [creating a new workflow type form and its associated steps](https://github.com/DUNE/dunedb/wiki/Create-or-Edit-Workflow-Type-Form-and-Steps).  **Please note that creating new workflow type forms can only be done by users with the '<u>manager</u>' role.**
 
