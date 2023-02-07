@@ -12,6 +12,8 @@ The second section of the page, denoted by the green-outlined form, displays the
 
 Certain action information pages will have an additional section similar to the following, located just below the green-outlined type form:
 
+![Add-Images-to-Action-Record](https://user-images.githubusercontent.com/1489680/217118740-131f4535-a433-44bf-a915-d15897d57cd4.png)
+
 This section allows users to add images to the action's record.  **Please note that <u>this functionality is only available for a small number of selected action types</u> - only actions of those types will have this section displayed on their action information page.  If this section does not appear on a particular action's information page, then it is of a type that does not permit images to be added.**
 
 To add one or more images, the user should press the blue **`[Select Images]`** button, which will open a dialog box to allow images to be chosen from the user's local device.  Once chosen (and the dialog box is closed), the image file name(s) will be shown to the left of the selection button.  Once the user is happy with their choice of image(s), they must then press the **`[Confirm Upload]`** button - this will turn green when at least one image has been selected.
