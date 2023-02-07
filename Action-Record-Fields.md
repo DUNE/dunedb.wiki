@@ -25,3 +25,4 @@ Every action record in the database will <u>always</u> contain the fields descri
 In addition to the above fields, an action record may also contain one or more of the following fields, depending on the action type and from where in the interface it was first performed.  As above, **unless otherwise indicated, all fields are automatically added and/or updated by the database when the action is performed or edited**
 
 * ```workflowId``` [string] : 24 alphanumeric characters, used only by **actions created via workflows**, this contains the ```workflowId``` of the originating workflow 
+* ```images``` [array of strings] : used only by **selected action types**, this contains the data associated with any images that have been added to this record (one image per array entry), expressed as base64-encoded strings ... **such strings may contain many hundreds of thousands of characters**, depending on the image size.
