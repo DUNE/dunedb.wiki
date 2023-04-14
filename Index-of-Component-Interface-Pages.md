@@ -8,4 +8,5 @@ The following is a list of all pages in the database interface relating to compo
 * [View Component Information](https://github.com/DUNE/dunedb/wiki/View-Component-Information)
 * [View and Print Component QR Codes](https://github.com/DUNE/dunedb/wiki/View-Component-QR-Codes)
 * [View and Print Component Summary](https://github.com/DUNE/dunedb/wiki/View-Component-Summary)
+* [View and Print Component Executive Summary](https://github.com/DUNE/dunedb/wiki/View-Component-Executive-Summary)
 * [View Component JSON Record](https://github.com/DUNE/dunedb/wiki/View-Component-JSON-Record)
