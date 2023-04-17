@@ -8,8 +8,6 @@ The top section of the page always shows common information about the action reg
 
 The second section of the page, denoted by the green-outlined form, displays the type form corresponding to the action's type, populated by any existing user-defined information.  Below this is an expandable list of all versions of this action (collapsed by default), each of which can be viewed by clicking the corresponding hyperlink.  Finally, this section of the page also includes buttons for [editing the action's information](https://github.com/DUNE/dunedb/wiki/Perform-or-Edit-Action-(Specified-Component)) and [viewing the action's full JSON record](https://github.com/DUNE/dunedb/wiki/View-Action-JSON-Record).
 
-**Please note that editing action information through this interface page has been disabled for <u>actions whose type form includes the Number Array form component</u>**, due to a bug which results in data that has been previously entered into a Number Array being lost during editing.  Editing will be re-enabled when we are able to fix this issue.
-
 ## Add Images to Action Record
 
 Certain action information pages will have an additional section similar to the following, located just below the green-outlined type form:
