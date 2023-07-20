@@ -6,11 +6,11 @@ An action's information page looks similar to the following:
 
 The top section of the page always shows common information about the action regardless of its type - its type name, ID, the full UUID of the component on which it was performed (and a direct link to that component's [information page](https://github.com/DUNE/dunedb/wiki/View-Component-Information)), whether the action is part of a workflow, and details about when and by who the action's information was last modified.  A button is also available for [performing a new action](https://github.com/DUNE/dunedb/wiki/Perform-Action-(Unspecified-Component)) of the same type as the one being viewed.
 
-The second section of the page, denoted by the green-outlined form, displays the type form corresponding to the action's type, populated by any existing user-defined information.  Below this is an expandable list of all versions of this action (collapsed by default), each of which can be viewed by clicking the corresponding hyperlink.  Finally, this section of the page also includes buttons for [editing the action's information](https://github.com/DUNE/dunedb/wiki/Perform-or-Edit-Action-(Specified-Component)) and [viewing the action's full JSON record](https://github.com/DUNE/dunedb/wiki/View-Action-JSON-Record).
+The second section of the page begins by displaying a green-outlined form containing the type form corresponding to the action's type, populated by any existing user-defined information.  This may be followed by additional information tables, depending on the action's type - for example, 'Single Layer Tension Measurements' type actions will have tables showing which wires have been re-tensioned.  Regardless of any additional information, below this is an expandable list of all versions of this action (collapsed by default), each of which can be viewed by clicking the corresponding hyperlink.  Finally, this section of the page also includes buttons for [editing the action's information](https://github.com/DUNE/dunedb/wiki/Perform-or-Edit-Action-(Specified-Component)) and [viewing the action's full JSON record](https://github.com/DUNE/dunedb/wiki/View-Action-JSON-Record).
 
 ## Add Images to Action Record
 
-Certain action information pages will have an additional section similar to the following, located just below the green-outlined type form:
+Certain action information pages will have an additional section similar to the following, located below the green-outlined type form:
 
 ![Add-Images-to-Action-Record](https://user-images.githubusercontent.com/1489680/217118740-131f4535-a433-44bf-a915-d15897d57cd4.png)
 
